@@ -13,6 +13,7 @@ const bookArt = document.querySelector("#book-art");
 const pickupArt = document.querySelector("#pickup-art");
 const choices = [...document.querySelectorAll(".rabbit-book-option")];
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+const narrowScreen = window.matchMedia("(max-width: 720px)");
 
 const books = {
   star: { title: "The Little Star", mark: "✦", color: "#a98ab4" },
@@ -54,6 +55,13 @@ function finishAction() {
 }
 
 function play(action, duration) {
+  if (narrowScreen.matches && !paused && !reducedMotion.matches) {
+    const frame = scene.getBoundingClientRect();
+    const banner = document.querySelector(".top").getBoundingClientRect().bottom;
+    if (frame.top < banner || frame.bottom > window.innerHeight) {
+      window.scrollBy({ top: frame.top - banner - 8, behavior: "instant" });
+    }
+  }
   window.clearTimeout(actionTimer);
   delete scene.dataset.action;
   // Repeat the motion even when the same button is pressed twice.

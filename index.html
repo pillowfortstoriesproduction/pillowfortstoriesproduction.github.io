@@ -12,34 +12,238 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="top">
     <div class="wrap masthead">
-      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✧</span><span>Pillow Fort<small>STORIES</small></span></a>
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">✧</span><span>Pillow Fort<small>STORIES</small></span></a>
       <nav class="tabs" aria-label="Main navigation">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="watch.html">Watch</a>
-        <a href="books.html">Books</a>
-        <a href="philosophy.html">About</a>
-        <a href="fort.html">Playroom</a>
+        <a href="#home">Home</a>
+        <a href="#watch">Watch</a>
+        <a href="#books">Books</a>
+        <a href="#download-app">Download the App</a>
+        <a href="#playroom">Playroom</a>
+        <a href="#about">About</a>
       </nav>
     </div>
   </header>
-  <main id="main" class="wrap page">
-    <section class="home-hero">
-      <div class="welcome">
-        <p class="eyebrow">Animated read-alongs for children</p>
-        <h1>Welcome to<br>Pillow Fort <em>Stories!</em></h1>
-        <p>Grab a cozy blanket, pull up a pillow, and crawl into a space where imagination meets science-backed learning.</p>
-        <p>We bring classic tales to life with warm narration, gentle animation, and on-screen words that follow the voice.</p>
-        <a class="button" href="fort.html">Step inside the fort <span aria-hidden="true">→</span></a>
+  <main id="main" tabindex="-1">
+    <section id="home" class="site-section home-section" aria-labelledby="home-heading">
+      <div class="wrap">
+        <div class="home-hero">
+          <div class="welcome">
+            <p class="eyebrow">Animated read-alongs for children</p>
+            <h1 id="home-heading">Welcome to<br>Pillow Fort <em>Stories!</em></h1>
+            <p>Grab a cozy blanket, pull up a pillow, and crawl into a space where imagination meets science-backed learning.</p>
+            <p>We bring classic tales to life with warm narration, gentle animation, and on-screen words that follow the voice.</p>
+            <a class="button" href="#playroom">Step inside the fort <span aria-hidden="true">→</span></a>
+          </div>
+          <img class="cover" src="assets/pillow-fort-stories.jpeg" width="1024" height="1024" fetchpriority="high" alt="Pillow Fort Stories watercolor artwork, with a plush rabbit and a storybook under a patchwork tent.">
+        </div>
       </div>
-      <img class="cover" src="assets/pillow-fort-stories.jpeg" width="1024" height="1024" fetchpriority="high" alt="Pillow Fort Stories watercolor artwork, with a plush rabbit and a storybook under a patchwork tent.">
     </section>
-    <nav class="home-panels" aria-label="Explore the site">
-      <a class="panel quick-link" href="watch.html"><span class="tile-mark honey" aria-hidden="true">▷</span><span><strong>Watch</strong><small>YouTube read-alongs</small></span><span aria-hidden="true">→</span></a>
-      <a class="panel quick-link" href="books.html"><span class="tile-mark rose" aria-hidden="true">▤</span><span><strong>The bookshelf</strong><small>EPUB and PDF editions</small></span><span aria-hidden="true">→</span></a>
-      <a class="panel quick-link" href="philosophy.html#research"><span class="tile-mark sage" aria-hidden="true">✦</span><span><strong>Our approach</strong><small>Research behind the read-alongs</small></span><span aria-hidden="true">→</span></a>
-      <a class="panel quick-link" href="philosophy.html#about"><span class="tile-mark lilac" aria-hidden="true">❋</span><span><strong>Meet the creators</strong><small>Sonny and Carlos</small></span><span aria-hidden="true">→</span></a>
-    </nav>
+
+    <section id="watch" class="site-section watch-section" aria-labelledby="watch-heading">
+      <div class="wrap">
+        <header class="page-heading">
+          <p class="eyebrow">On YouTube</p>
+          <h2 id="watch-heading">Watch our <em>read-alongs.</em></h2>
+          <p>Classic tales, gentle animation, and on-screen words that follow the narration.</p>
+        </header>
+        <section class="panel watch-panel" aria-labelledby="watch-title">
+          <div class="watch-art">
+            <img src="assets/pillow-fort-stories.jpeg" width="1024" height="1024" loading="lazy" alt="The Pillow Fort Stories rabbit waits with an open book inside a quilt fort.">
+          </div>
+          <div>
+            <p class="status">Coming soon</p>
+            <h3 id="watch-title">The first read-along is on its way.</h3>
+            <p>Episodes and the official YouTube subscribe link will appear here.</p>
+            <div id="youtube-subscribe" class="subscribe-slot">
+              <!-- Replace this status with the official YouTube subscribe link when available. -->
+              <span aria-hidden="true">▷</span> Subscribe on YouTube <small>Coming soon</small>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="books" class="site-section books-section" aria-labelledby="books-heading">
+      <div class="wrap">
+        <header class="page-heading">
+          <p class="eyebrow">The storybook shelf</p>
+          <h2 id="books-heading">Books to <em>read together.</em></h2>
+          <p>Our EPUB and PDF storybooks will be free to download. The first editions are in development.</p>
+        </header>
+        <div class="grid two">
+          <article class="panel book-panel">
+            <div class="book-art rose" aria-hidden="true"><span>✦</span><span class="book-spine">EPUB</span></div>
+            <div><p class="status">Work in progress</p><h3>EPUB editions</h3><p>Digital storybooks for compatible reading apps and e-readers.</p></div>
+          </article>
+          <article class="panel book-panel">
+            <div class="book-art sage" aria-hidden="true"><span>☾</span><span class="book-spine">PDF</span></div>
+            <div><p class="status">Work in progress</p><h3>PDF editions</h3><p>Storybooks with fixed page layouts for reading on screen or printing at home.</p></div>
+          </article>
+        </div>
+        <p class="panel note">Free download links will appear here as each edition becomes available.</p>
+      </div>
+    </section>
+
+    <section id="download-app" class="site-section app-section" aria-labelledby="download-app-heading">
+      <div class="wrap">
+        <header class="page-heading">
+          <h2 id="download-app-heading">Download the <em>app.</em></h2>
+        </header>
+        <article class="panel book-panel">
+          <div class="app-art lilac" aria-hidden="true"><span>✦</span></div>
+          <div><p class="status">Coming soon</p><h3>The Pillow Fort Stories app</h3><p>The app will be paid. Pricing and download details will appear here when it’s ready.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="playroom" class="site-section playroom-section" aria-labelledby="playroom-heading">
+      <div class="wrap">
+        <header class="page-heading room-heading">
+          <p class="eyebrow">The playroom</p>
+          <h2 id="playroom-heading">Inside the <em>pillow fort.</em></h2>
+        </header>
+        <div class="room-layout">
+          <div class="room-scene" id="room-scene">
+            <div class="room-art">
+              <img class="room-backdrop" src="assets/pillow-fort-stories.jpeg" width="1024" height="1024" loading="lazy" alt="The original Pillow Fort Stories watercolor. A floppy-eared rabbit sits beside an open book under golden lights in a patchwork fort.">
+              <div class="room-shade" aria-hidden="true"></div>
+              <div class="light-effects" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <span class="book-glow" aria-hidden="true"></span>
+              <span class="rabbit-eye eye-left" aria-hidden="true"></span>
+              <span class="rabbit-eye eye-right" aria-hidden="true"></span>
+              <span class="rabbit-sparkle" aria-hidden="true">✦</span>
+              <div id="room-hotspots" hidden>
+                <button class="hotspot rabbit-hotspot" type="button" data-activity="rabbit" aria-label="Say hello to the rabbit"><span aria-hidden="true">♡</span></button>
+                <button class="hotspot light-hotspot" type="button" data-activity="lights" aria-label="Dim the fairy lights" aria-pressed="false"><span aria-hidden="true">✦</span></button>
+                <button class="hotspot book-hotspot" type="button" data-activity="book" aria-label="Open the storybook" aria-expanded="false" aria-controls="mini-book"><span aria-hidden="true">▤</span></button>
+              </div>
+            </div>
+          </div>
+          <section class="panel room-side" aria-labelledby="room-panel-title">
+            <p class="eyebrow">A tiny visit</p>
+            <h3 id="room-panel-title">Pull up a pillow.</h3>
+            <p>Tap something in the picture or choose an activity below.</p>
+            <div class="room-choices" id="room-choices" hidden>
+              <button class="room-choice" type="button" data-activity="rabbit">
+                <span class="choice-image rabbit-thumb" aria-hidden="true"></span> Say hello
+              </button>
+              <button class="room-choice" type="button" data-activity="lights" aria-label="Dim the fairy lights" aria-pressed="false">
+                <span class="choice-image lights-thumb" aria-hidden="true"></span> <span id="lights-label">Dim the lights</span>
+              </button>
+              <button class="room-choice" type="button" data-activity="book" aria-expanded="false" aria-controls="mini-book">
+                <span class="choice-image book-thumb" aria-hidden="true"></span> Read a story
+              </button>
+            </div>
+            <p class="room-message" id="room-message" role="status">The rabbit is waiting for a friend.</p>
+            <div class="mini-book" id="mini-book" hidden>
+              <div class="mini-book-title">
+                <span class="page-picture" id="page-picture" aria-hidden="true">✦</span>
+                <div><h4>The Little Star</h4><p id="story-page" role="status">A little star peeked through the quilt.</p></div>
+              </div>
+              <div class="mini-book-controls">
+                <span id="page-count">Page 1 of 3</span>
+                <button class="text-button" id="turn-page" type="button">Turn the page →</button>
+              </div>
+            </div>
+            <noscript><p>The Little Star. A little star peeked through the quilt. The rabbit lifted a corner. Come in, little star. The star settled beside the book. The fort felt warm and bright.</p></noscript>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="site-section about-section" aria-labelledby="about-heading">
+      <div class="wrap">
+        <header class="page-heading about-heading">
+          <p class="eyebrow">Pillow Fort Stories</p>
+          <h2 id="about-heading">Behind the <em>pillow fort.</em></h2>
+        </header>
+        <nav class="about-links" aria-label="In the About section">
+          <a href="#about-title">Our story</a>
+          <a href="#why-we-started">Why we started</a>
+          <a href="#research">Reading research</a>
+        </nav>
+        <section class="about-panel" aria-labelledby="about-title">
+          <article class="panel team-intro">
+            <p class="eyebrow">The team behind the stories</p>
+            <h3 id="about-title">How Pillow Fort Stories began</h3>
+            <p>We’re Dr. Sonny Elizaldi and Dr. Carlos Daniel Carrasco, two friends with PhDs and a shared interest in education, child development, and cognitive science.</p>
+            <p>Pillow Fort Stories is our project for children and families. We turn classic tales into calm, animated read-alongs with warm narration and on-screen words, so families can enjoy a story and talk about it together.</p>
+          </article>
+          <div class="grid two">
+            <article class="panel person"><span class="initials rose" aria-hidden="true">SE</span><div><p class="eyebrow">Co-founder</p><h3>Dr. Sonny Elizaldi</h3></div></article>
+            <article class="panel person"><span class="initials sage" aria-hidden="true">CC</span><div><p class="eyebrow">Co-founder</p><h3>Dr. Carlos Daniel Carrasco</h3></div></article>
+          </div>
+        </section>
+        <section id="why-we-started" class="about-panel" aria-labelledby="mission-title">
+          <div class="panel mission">
+            <div><p class="eyebrow">Why we started</p><h3 id="mission-title">Reading builds confidence.</h3><p>We make calm read-alongs so families can enjoy a story together, talk about what happens, and give children more chances to see and hear words.</p><a href="#research">Read about our approach <span aria-hidden="true">→</span></a></div>
+            <div class="mission-stat"><strong>31%</strong><p>of U.S. fourth graders scored at or above NAEP Proficient in reading in 2024.</p><a href="https://www.nationsreportcard.gov/reports/reading/2024/g4_8/">The Nation’s Report Card</a></div>
+          </div>
+          <section class="reading-benefits" aria-labelledby="benefits-title">
+            <h3 id="benefits-title">What children get from reading</h3>
+            <div class="grid benefits-grid">
+              <article class="panel benefit">
+                <h4>More words to understand and use</h4>
+                <p>A review of 19 randomized trials found small gains in how well children understood and used language when caregivers were coached to share picture books with them.</p>
+                <a href="https://doi.org/10.1111/cdev.13225">Dowdall et al. (2020)</a>
+              </article>
+              <article class="panel benefit">
+                <h4>Time to talk and connect</h4>
+                <p>The American Academy of Pediatrics recommends shared reading from birth through at least kindergarten. Books give children and caregivers a chance to talk, respond to each other, and build a routine together.</p>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/39342414/">American Academy of Pediatrics (2024)</a>
+              </article>
+              <article class="panel benefit">
+                <h4>Practice that can build over time</h4>
+                <p>Across studies from early childhood to young adulthood, more exposure to books and other print went hand in hand with stronger reading skills. The review suggests the relationship can work both ways.</p>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/21219054/">Mol &amp; Bus (2011)</a>
+              </article>
+            </div>
+          </section>
+        </section>
+        <section id="research" class="about-panel" aria-labelledby="research-title">
+          <header class="research-intro"><h3 id="research-title">Our reading philosophy</h3><p>We want children to enjoy a story, follow what happens, and have something to talk about afterward. Here’s how the research shapes the choices we make.</p></header>
+          <div class="grid two evidence">
+            <article class="panel evidence-card"><span class="tile-mark rose" aria-hidden="true">✦</span><h4>Give every movement a job</h4>
+              <p>Reviews of digital storybooks found that animation and sound tied to the story can support comprehension and word learning. Games and unrelated hotspots can pull attention away.</p>
+              <p><strong>In our stories:</strong> Animate actions that clarify the plot or a word’s meaning. Keep the playful extras in the separate fort room.</p>
+              <p class="sources"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4647204/">Takacs, Swart &amp; Bus (2015)</a> · <a href="https://doi.org/10.3102/0034654321998074">Furenes, Kucirkova &amp; Bus (2021)</a></p>
+            </article>
+            <article class="panel evidence-card"><span class="tile-mark lilac" aria-hidden="true">Aa</span><h4>Make words easy to follow</h4>
+              <p>In a classroom trial, preschool teachers who called attention to print during shared reading helped build early literacy skills. In a separate six-week trial with school-age children, TV subtitles produced no extra gains in reading fluency.</p>
+              <p><strong>In our stories:</strong> Use large, readable text timed to narration so families can follow along or pause to point out a word. We use this as a reading support alongside explicit instruction and practice.</p>
+              <p class="sources"><a href="https://pubmed.ncbi.nlm.nih.gov/22506889/">Piasta et al. (2012)</a> · <a href="https://doi.org/10.1111/bjop.70066">Lopukhina et al. (2026)</a></p>
+            </article>
+            <article class="panel evidence-card"><span class="tile-mark sage" aria-hidden="true">☾</span><h4>Make room for a conversation</h4>
+              <p>A review of 19 randomized trials found small gains in children’s expressive and receptive language from programs that trained caregivers to share picture books.</p>
+              <p><strong>In our stories:</strong> Offer a question families can pause for, such as “What do you think happens next?” Leave room for a child to answer in their own words.</p>
+              <p class="sources"><a href="https://doi.org/10.1111/cdev.13225">Dowdall et al. (2020)</a></p>
+            </article>
+            <article class="panel evidence-card"><span class="tile-mark honey" aria-hidden="true">❋</span><h4>Look for engagement with the story</h4>
+              <p>A systematic review of shared reading found no reliable overall engagement advantage for e-books or paper books. The studies considered several kinds of engagement, including what children watched and what they talked about.</p>
+              <p><strong>In our pilots:</strong> Look for whether children can retell a moment or talk about a character’s choice. Treat watch time as a viewing measure.</p>
+              <p class="sources"><a href="https://doi.org/10.1016/j.ijcci.2023.100632">Clinton-Lisell, Strouse &amp; Langowski (2024)</a></p>
+            </article>
+          </div>
+          <p class="panel note">These studies inform our design. We haven’t measured the effects of Pillow Fort Stories on children’s reading skills.</p>
+        </section>
+      </div>
+    </section>
   </main>
-  <footer class="footer"><div class="wrap footer-inner"><span>Pillow Fort Stories</span><a href="philosophy.html#about">About the creators</a></div></footer>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>Pillow Fort Stories</span>
+      <small>A Pillow Fort Productions project · Established <time datetime="2026-12-13">December 13, 2026</time></small>
+    </div>
+    <nav class="wrap footer-links" aria-label="Footer navigation">
+      <a href="#home">Back to top ↑</a>
+      <a href="#watch">Watch</a>
+      <a href="#books">Books</a>
+      <a href="#download-app">Download the App</a>
+      <a href="#playroom">Playroom</a>
+      <a href="#about">About</a>
+    </nav>
+  </footer>
+  <script src="navigation.js" defer></script>
+  <script src="fort.js" defer></script>
 </body>
 </html>

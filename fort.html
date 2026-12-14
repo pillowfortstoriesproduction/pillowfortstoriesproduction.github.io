@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6ed">
+  <meta name="description" content="Step into a cozy watercolor pillow fort, tap the rabbit, and read a tiny story.">
+  <title>Playroom · Pillow Fort Productions</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap masthead">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✧</span><span>Pillow Fort<small>PRODUCTIONS</small></span></a>
+      <nav class="tabs" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="philosophy.html">Philosophy</a>
+        <a href="creators.html">Creators</a>
+        <a href="fort.html" aria-current="page">Playroom</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap page">
+    <header class="page-heading room-heading">
+      <p class="eyebrow">The playroom</p>
+      <h1>Inside the <em>pillow fort.</em></h1>
+    </header>
+    <div class="room-layout">
+      <div class="room-scene" id="room-scene">
+        <img class="room-backdrop" src="assets/fort-room.webp" width="1440" height="960" alt="Inside a quilted blanket fort with string lights, cushions, and a storybook.">
+        <button class="rabbit" id="rabbit" type="button" aria-label="Say hello to the rabbit" hidden>
+          <img src="assets/fort-rabbit.webp" width="560" height="560" alt="">
+        </button>
+      </div>
+      <div class="panel room-side">
+        <p class="eyebrow">A tiny visit</p>
+        <h2>Pull up a pillow.</h2>
+        <p>Say hello to the rabbit, try the fairy lights, or turn a page of the little story.</p>
+        <p class="room-message" id="room-message" role="status">The rabbit is waiting for a friend.</p>
+        <div class="room-controls" id="room-controls" hidden>
+          <button class="button button-light" id="rabbit-greet" type="button">Say hello</button>
+          <button class="button button-light" id="fairy-lights" type="button" aria-pressed="false">Dim the lights</button>
+        </div>
+        <div class="mini-book">
+          <h3>The Little Star</h3>
+          <p id="story-page" role="status">A little star peeked through the quilt.</p>
+          <div class="mini-book-controls" id="mini-book-controls" hidden>
+            <span id="page-count">Page 1 of 3</span>
+            <button class="text-button" id="turn-page" type="button">Turn the page →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="fort.js" defer></script>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>Pillow Fort Productions</span><a href="creators.html">About the creators</a></div></footer>
+</body>
+</html>

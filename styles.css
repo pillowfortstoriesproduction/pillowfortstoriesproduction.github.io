@@ -41,10 +41,13 @@ main { padding-top: var(--navigation-height); }
 .brand small { display: block; margin-top: .38rem; font: 800 .54rem/1 var(--ui); letter-spacing: .21em; }
 .brand-mark, .tile-mark, .initials { display: grid; place-items: center; flex: none; }
 .brand-mark { width: 39px; height: 39px; border-radius: 50%; border: 1px solid #e3cbbd; color: var(--plum); background: #f5e5d9; }
-.bunny-silhouette { position: relative; width: 18px; height: 14px; margin-top: 9px; border-radius: 48% 48% 52% 52%; background: currentColor; }
-.bunny-silhouette::before, .bunny-silhouette::after { content: ''; position: absolute; width: 6px; height: 15px; border-radius: 55% 45% 55% 55%; background: currentColor; transform-origin: bottom; }
-.bunny-silhouette::before { top: -11px; left: 3px; transform: rotate(-13deg); }
-.bunny-silhouette::after { top: -10px; right: 2px; transform: rotate(25deg); }
+/* Head and both floppy ears traced from the original Pillow Fort Stories watercolor. */
+.bunny-silhouette {
+  width: 31px;
+  height: 26px;
+  background: currentColor;
+  clip-path: path("M 9.69 5.27 C 10.71 4.2 12.11 3.5 13.45 3.07 C 13.78 2.26 14.1 1.67 14.59 1.4 C 14.53 2.05 14.21 2.42 14.05 2.8 C 14.59 2.26 14.91 2.1 15.18 2.05 C 14.96 2.37 14.75 2.64 14.59 2.91 C 15.02 2.69 15.5 2.64 15.82 2.69 C 16.68 2.64 17.22 2.69 17.87 2.85 C 19.05 1.99 20.24 2.37 21.69 3.34 C 23.9 4.79 25.99 8.13 27.82 11.57 C 29.33 14.37 30.25 16.31 29.82 17.6 C 29.55 18.73 28.63 19.11 27.56 18.89 C 25.73 18.68 24.43 17.28 23.09 14.85 C 22.12 16.25 20.24 17.28 18.62 17.65 C 16.15 18.14 13.19 17.65 11.19 16.63 C 10.12 16.04 9.53 15.5 9.04 14.8 C 8.56 17.71 7.59 20.77 6.14 22.93 C 5.01 24.6 3.55 25.24 2.58 24.6 C 1.02 23.57 0.81 20.61 1.45 17.98 C 2.05 15.34 3.34 12.11 4.57 9.53 C 5.81 7.05 7.64 4.84 9.69 5.27 Z");
+}
 .tabs { display: flex; flex-wrap: wrap; gap: .35rem; padding: .26rem; border-radius: 28px; background: #f1e9e0; border: 1px solid #e9ded2; }
 .tabs a { border-radius: 22px; text-decoration: none; padding: .49rem .91rem; font-size: .86rem; font-weight: 750; }
 .tabs a:hover, .tabs a[aria-current="location"] { background: var(--paper); }

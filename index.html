@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#faf6ed">
   <meta name="description" content="Cozy animated read-alongs for children, with classic stories, warm narration, and words on screen.">
   <title>Pillow Fort Stories</title>
-  <link rel="stylesheet" href="styles.css?v=mobile-hero">
+  <link rel="stylesheet" href="styles.css?v=reading-rabbit">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -95,49 +95,56 @@
           <h2 id="playroom-heading">Inside the <em>pillow fort.</em></h2>
         </header>
         <div class="room-layout">
-          <div class="room-scene" id="room-scene">
+          <div class="room-scene" id="room-scene" data-book="star">
             <div class="room-art">
-              <img class="room-backdrop" src="assets/pillow-fort-stories.jpeg" width="1024" height="1024" loading="lazy" alt="The original Pillow Fort Stories watercolor. A floppy-eared rabbit sits beside an open book under golden lights in a patchwork fort.">
-              <div class="room-shade" aria-hidden="true"></div>
-              <div class="light-effects" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <span class="book-glow" aria-hidden="true"></span>
-              <span class="rabbit-eye eye-left" aria-hidden="true"></span>
-              <span class="rabbit-eye eye-right" aria-hidden="true"></span>
-              <span class="rabbit-sparkle" aria-hidden="true">✦</span>
-              <div id="room-hotspots" hidden>
-                <button class="hotspot rabbit-hotspot" type="button" data-activity="rabbit" aria-label="Say hello to the rabbit"><span aria-hidden="true">♡</span></button>
-                <button class="hotspot light-hotspot" type="button" data-activity="lights" aria-label="Dim the fairy lights" aria-pressed="false"><span aria-hidden="true">✦</span></button>
-                <button class="hotspot book-hotspot" type="button" data-activity="book" aria-label="Open the storybook" aria-expanded="false" aria-controls="mini-book"><span aria-hidden="true">▤</span></button>
+              <img class="room-backdrop" src="assets/pillow-fort-stories.jpeg" width="1024" height="1024" loading="lazy" alt="The watercolor rabbit sits under fairy lights in our patchwork pillow fort.">
+              <div class="room-patch" aria-hidden="true">
+                <img id="room-plate" src="assets/fort-reading-backdrop.webp" width="1024" height="1024" loading="lazy" alt="">
               </div>
+              <img class="rabbit-body" src="assets/pillow-fort-stories.jpeg" width="1024" height="1024" loading="lazy" alt="">
+              <div class="rabbit-head" aria-hidden="true">
+                <img src="assets/pillow-fort-stories.jpeg" width="1024" height="1024" loading="lazy" alt="">
+                <span class="rabbit-eye eye-left"></span>
+                <span class="rabbit-eye eye-right"></span>
+              </div>
+              <div class="reading-book" aria-hidden="true">
+                <span class="book-leaf book-left"><i id="book-art">✦</i></span>
+                <span class="book-leaf book-right"></span>
+                <span class="book-leaf book-flip"></span>
+              </div>
+              <div class="waving-paw" aria-hidden="true">
+                <img src="assets/pillow-fort-stories.jpeg" width="1024" height="1024" loading="lazy" alt="">
+              </div>
+              <div class="picking-paw" aria-hidden="true">
+                <img src="assets/pillow-fort-stories.jpeg" width="1024" height="1024" loading="lazy" alt="">
+              </div>
+              <span class="pickup-book" aria-hidden="true"><span id="pickup-art">✦</span></span>
+              <span class="rabbit-sparkles" aria-hidden="true">✧ <span>✦</span></span>
+              <span class="rabbit-bubble" id="rabbit-bubble" aria-hidden="true"></span>
+              <button class="rabbit-hotspot" id="rabbit-hotspot" type="button" aria-label="Say hi to the rabbit" hidden></button>
             </div>
           </div>
           <section class="panel room-side" aria-labelledby="room-panel-title">
-            <p class="eyebrow">A tiny visit</p>
-            <h3 id="room-panel-title">Pull up a pillow.</h3>
-            <p>Tap something in the picture or choose an activity below.</p>
-            <div class="room-choices" id="room-choices" hidden>
-              <button class="room-choice" type="button" data-activity="rabbit">
-                <span class="choice-image rabbit-thumb" aria-hidden="true"></span> Say hello
-              </button>
-              <button class="room-choice" type="button" data-activity="lights" aria-label="Dim the fairy lights" aria-pressed="false">
-                <span class="choice-image lights-thumb" aria-hidden="true"></span> <span id="lights-label">Dim the lights</span>
-              </button>
-              <button class="room-choice" type="button" data-activity="book" aria-expanded="false" aria-controls="mini-book">
-                <span class="choice-image book-thumb" aria-hidden="true"></span> Read a story
-              </button>
-            </div>
-            <p class="room-message" id="room-message" role="status">The rabbit is waiting for a friend.</p>
-            <div class="mini-book" id="mini-book" hidden>
-              <div class="mini-book-title">
-                <span class="page-picture" id="page-picture" aria-hidden="true">✦</span>
-                <div><h4>The Little Star</h4><p id="story-page" role="status">A little star peeked through the quilt.</p></div>
+            <p class="eyebrow">Storytime companion</p>
+            <h3 id="room-panel-title">Read with the rabbit.</h3>
+            <p>Tap the rabbit to say hi or pick what it reads next.</p>
+            <div class="room-interactions" id="room-interactions" hidden>
+              <div class="rabbit-actions">
+                <button class="button" id="rabbit-hello" type="button">Say hi <span aria-hidden="true">♡</span></button>
+                <button class="button room-secondary" id="rabbit-wiggle" type="button">Wiggle ears</button>
               </div>
-              <div class="mini-book-controls">
-                <span id="page-count">Page 1 of 3</span>
-                <button class="text-button" id="turn-page" type="button">Turn the page →</button>
-              </div>
+              <fieldset class="rabbit-books">
+                <legend>Pick a book</legend>
+                <div class="rabbit-book-options">
+                  <button class="rabbit-book-option" data-title="star" type="button" aria-pressed="true"><span aria-hidden="true">✦</span>The Little Star</button>
+                  <button class="rabbit-book-option" data-title="rain" type="button" aria-pressed="false"><span aria-hidden="true">☂</span>A Rainy Day</button>
+                  <button class="rabbit-book-option" data-title="leaf" type="button" aria-pressed="false"><span aria-hidden="true">❧</span>The Lost Leaf</button>
+                </div>
+              </fieldset>
+              <p class="room-message" id="room-message" role="status">The rabbit is reading The Little Star.</p>
+              <button class="room-motion" id="rabbit-motion" type="button" aria-pressed="false">Pause playroom motion</button>
             </div>
-            <noscript><p>The Little Star. A little star peeked through the quilt. The rabbit lifted a corner. Come in, little star. The star settled beside the book. The fort felt warm and bright.</p></noscript>
+            <noscript><p>The rabbit is reading The Little Star.</p></noscript>
           </section>
         </div>
       </div>
@@ -251,6 +258,6 @@
     </nav>
   </footer>
   <script src="navigation.js?v=viewport" defer></script>
-  <script src="fort.js" defer></script>
+  <script src="fort.js?v=reading-rabbit" defer></script>
 </body>
 </html>

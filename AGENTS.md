@@ -1,6 +1,6 @@
 # Working on Pillow Fort Stories
 
-Read [HANDOFF.md](HANDOFF.md) when you open this repository. It records the current state of the playroom, how to set up Blender on Sonny’s computer, and where to find active work.
+Read [HANDOFF.md](HANDOFF.md) when you open this repository. It records the current state of the playroom, how to connect Blender to Codex on either computer, and where to find active work.
 
 ## Sync and hand off work
 
